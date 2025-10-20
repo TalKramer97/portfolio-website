@@ -1,40 +1,80 @@
 <!DOCTYPE html>
-</html><html lang="en">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="public/styles/style.css">
-    <title>My Portfolio</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="public/styles/style.css" />
+  <title>Tal Kramer | Portfolio</title>
 </head>
 <body>
-    <header>
-        <h1>Welcome to My Portfolio</h1>
-    </header>
 
-    <main>
-        <section id="about">
-            <h2>About Me</h2>
-            <p>Hi, I’m Tal Kramer — a passionate Computer Science student at SCE College in Be’er Sheva, Israel.  
-            I’m deeply interested in software development, full-stack engineering, and data science.  
-            I enjoy building projects that combine creativity and logic — from web applications to machine learning models.  
+  <!-- ===== Header / Welcome Section ===== -->
+  <header id="hero">
+    <h1>Welcome to My Portfolio</h1>
+    <p>Explore my journey as a Computer Science student, developer, and problem solver.</p>
+    <a class="button" href="#about">Learn More About Me</a>
+  </header>
 
-            I’m a fast learner, a team player, and I love solving problems through code.  
-            When I’m not programming, I enjoy exploring new technologies and improving my skills every day.  
+  <!-- ===== About Me ===== -->
+  <section id="about">
+  <h2>About Me</h2>
+  <p>
+    Hi, I’m <strong>Tal Kramer</strong> — a Computer Science student at SCE College in Be’er Sheva, Israel.  
+    I’m passionate about software development and data science, and I enjoy creating solutions that combine logical thinking and creativity.
+  </p>
+  <p>
+    I work mainly with <strong>Python, Java, and C++</strong>, and I have hands-on experience with popular Python libraries such as 
+    <strong>Pandas, NumPy,</strong> and <strong>scikit-learn</strong> for data analysis and machine learning.  
+    I’m also familiar with <strong>HTML, CSS, and JavaScript</strong> for building simple web projects.
+  </p>
+  <p>
+    I’m a fast learner, a team player, and I enjoy solving challenging problems through code.  
+    I’m currently looking for opportunities to gain practical experience, grow as a developer, and contribute to meaningful projects in data-driven or software environments.
+  </p>
+</section>
 
-            Currently, I’m looking for opportunities to gain hands-on experience and grow as a developer while contributing to meaningful projects.
-        </p>
-        </section>
-    </main>
+  <!-- ===== Projects ===== -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card" data-github="https://github.com/TalKramer97?tab=repositories">
+        <h3>Car Sales Management</h3>
+        <p>Java + Database project for managing car inventory, sales, and customers.</p>
+      </div>
+      <div class="project-card" data-github="https://github.com/TalKramer97?tab=repositories">
+        <h3>Wafer Scratch Detection</h3>
+        <p>Deep learning CNN model for detecting scratches on semiconductor wafers.</p>
+      </div>
+      <div class="project-card" data-github="https://github.com/TalKramer97?tab=repositories">
+        <h3>C++ Socket Chat App</h3>
+        <p>Real-time client-server chat system using threads, sockets, and synchronization.</p>
+      </div>
+      <div class="project-card" data-github="https://github.com/TalKramer97?tab=repositories">
+        <h3>Portfolio Website</h3>
+        <p>This website — designed and built from scratch using HTML, CSS, and JavaScript.</p>
+      </div>
+    </div>
+  </section>
 
-    <footer>
-        <p>&copy; 2025 Tal Kramer</p>
-        <div class="footer-links">
-            <a href="mailto:talkramer8@gmail.com">Email</a> |
-            <a href="https://www.linkedin.com/in/tal-kramer100" target="_blank">LinkedIn</a> |
-            <a href="https://github.com/TalKramer97" target="_blank">GitHub</a>
-        </div>
-    </footer>
+  <!-- ===== CV Section ===== -->
+  <section id="cv">
+    <h2>My Resume</h2>
+    <p>Want to learn more about my experience and skills?</p>
+    <a class="button" href="files/TalKramerCV.pdf" download>Download My CV</a>
+  </section>
 
-    <script src="public/js/index.js"></script>
+  <!-- ===== Footer / Contact ===== -->
+  <footer id="contact">
+    <h2>Contact Me</h2>
+    <p>Feel free to reach out — I’d love to connect!</p>
+    <div class="footer-links">
+      <a href="mailto:talkramer@gmail.com">📧 Email</a> |
+      <a href="https://www.linkedin.com/in/tal-kramer100" target="_blank">💼 LinkedIn</a> |
+      <a href="https://github.com/TalKramer97" target="_blank">🐙 GitHub</a>
+    </div>
+    <p>&copy; 2025 Tal Kramer</p>
+  </footer>
+
+  <script src="./public/js/index.js" defer></script>
 </body>
 </html>
